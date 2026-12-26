@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1000" height="400" viewBox="0 0 1000 400">
+<title id="title">Decision threshold and classification errors</title>
+<desc id="desc">With a normal score cutoff of 0.50, 56 attacks were missed and 51 normal connections triggered alerts. A higher cutoff reduces missed attacks but increases false alarms.</desc>
+<defs><linearGradient id="bg" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#0e1325"/><stop offset="1" stop-color="#201c40"/></linearGradient><linearGradient id="bar"><stop stop-color="#7868ea"/><stop offset="1" stop-color="#baa7fc"/></linearGradient></defs>
+<rect x="0" y="0" width="1000" height="400" rx="18" fill="url(#bg)"/>
+<g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif" style="font-variant-numeric: tabular-nums;">
+<text x="38" y="51" font-size="30" font-weight="700" text-anchor="start" letter-spacing="-0.6" fill="#f4f6ff">Which errors does the model make?</text>
+<text x="962" y="48" font-size="17" font-weight="700" text-anchor="end" letter-spacing="1.5" fill="#ae99ff">NSL-KDD  /  18,896 ROWS</text>
+<line x1="38" y1="77" x2="962" y2="77" stroke="#313855" stroke-width="1.5"/>
+<text x="38" y="116" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.2" fill="#bcc4df">AT A 0.50 CUTOFF</text>
+<text x="38" y="180" font-size="54" font-weight="700" text-anchor="start" letter-spacing="0" fill="#ffa772">56</text>
+<text x="38" y="208" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0" fill="#f4f6ff">Missed attacks</text>
+<text x="38" y="282" font-size="54" font-weight="700" text-anchor="start" letter-spacing="0" fill="#4de0c0">51</text>
+<text x="38" y="310" font-size="21" font-weight="500" text-anchor="start" letter-spacing="0" fill="#f4f6ff">False alarms</text>
+<line x1="274" y1="106" x2="274" y2="363" stroke="#313855" stroke-width="1.5"/>
+<line x1="346" y1="322" x2="937" y2="322" stroke="#313855" stroke-width="1.3"/>
+<text x="330" y="328" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0" fill="#bcc4df">0</text>
+<line x1="346" y1="270.75" x2="937" y2="270.75" stroke="#313855" stroke-width="1.3"/>
+<text x="330" y="276.75" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0" fill="#bcc4df">40</text>
+<line x1="346" y1="219.5" x2="937" y2="219.5" stroke="#313855" stroke-width="1.3"/>
+<text x="330" y="225.5" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0" fill="#bcc4df">80</text>
+<line x1="346" y1="168.25" x2="937" y2="168.25" stroke="#313855" stroke-width="1.3"/>
+<text x="330" y="174.25" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0" fill="#bcc4df">120</text>
+<line x1="346" y1="117" x2="937" y2="117" stroke="#313855" stroke-width="1.3"/>
+<text x="330" y="123" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0" fill="#bcc4df">160</text>
+<text x="346" y="350" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#bcc4df">0.10</text>
+<text x="493.75" y="350" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#bcc4df">0.30</text>
+<text x="641.5" y="350" font-size="17" font-weight="700" text-anchor="middle" letter-spacing="0" fill="#f4f6ff">0.50</text>
+<text x="789.25" y="350" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#bcc4df">0.70</text>
+<text x="937" y="350" font-size="17" font-weight="400" text-anchor="middle" letter-spacing="0" fill="#bcc4df">0.90</text>
+<line x1="641.5" y1="105" x2="641.5" y2="322" stroke="#9e9dc5" stroke-width="1.8" stroke-dasharray="5 6"/>
+<polyline points="346,136.22 353.39,138.78 360.77,140.06 368.16,142.63 375.55,145.19 382.94,145.19 390.32,145.19 397.71,147.75 405.1,147.75 412.49,149.03 419.88,150.31 427.26,150.31 434.65,150.31 442.04,151.59 449.42,151.59 456.81,151.59 464.2,151.59 471.59,151.59 478.98,152.88 486.36,152.88 493.75,152.88 501.14,154.16 508.52,155.44 515.91,161.84 523.3,175.94 530.69,179.78 538.08,191.31 545.46,196.44 552.85,200.28 560.24,209.25 567.63,216.94 575.01,219.5 582.4,220.78 589.79,222.06 597.17,227.19 604.56,227.19 611.95,229.75 619.34,232.31 626.72,237.44 634.11,241.28 641.5,250.25 648.89,256.66 656.28,261.78 663.66,265.63 671.05,269.47 678.44,272.03 685.83,272.03 693.21,272.03 700.6,272.03 707.99,272.03 715.38,272.03 722.76,273.31 730.15,274.59 737.54,274.59 744.92,274.59 752.31,274.59 759.7,275.88 767.09,275.88 774.48,275.88 781.86,277.16 789.25,278.44 796.64,279.72 804.02,281 811.41,284.84 818.8,286.13 826.19,287.41 833.58,289.97 840.96,291.25 848.35,291.25 855.74,291.25 863.13,292.53 870.51,295.09 877.9,295.09 885.29,296.38 892.67,297.66 900.06,297.66 907.45,297.66 914.84,297.66 922.23,297.66 929.61,300.22 937,300.22" stroke="#ffa772" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="641.5" cy="250.25" r="5.8" fill="#ffa772" stroke="#101327" stroke-width="2.5"/>
+<polyline points="346,307.91 353.39,304.06 360.77,304.06 368.16,302.78 375.55,302.78 382.94,302.78 390.32,301.5 397.71,300.22 405.1,300.22 412.49,300.22 419.88,300.22 427.26,300.22 434.65,300.22 442.04,300.22 449.42,300.22 456.81,300.22 464.2,300.22 471.59,300.22 478.98,298.94 486.36,298.94 493.75,297.66 501.14,296.38 508.52,296.38 515.91,295.09 523.3,292.53 530.69,292.53 538.08,292.53 545.46,292.53 552.85,291.25 560.24,288.69 567.63,286.13 575.01,284.84 582.4,283.56 589.79,279.72 597.17,279.72 604.56,269.47 611.95,266.91 619.34,265.63 626.72,265.63 634.11,260.5 641.5,256.66 648.89,255.38 656.28,254.09 663.66,252.81 671.05,248.97 678.44,248.97 685.83,247.69 693.21,246.41 700.6,245.13 707.99,245.13 715.38,245.13 722.76,245.13 730.15,240 737.54,240 744.92,237.44 752.31,237.44 759.7,236.16 767.09,236.16 774.48,233.59 781.86,229.75 789.25,222.06 796.64,219.5 804.02,218.22 811.41,215.66 818.8,213.09 826.19,209.25 833.58,206.69 840.96,202.84 848.35,197.72 855.74,197.72 863.13,196.44 870.51,187.47 877.9,182.34 885.29,179.78 892.67,177.22 900.06,172.09 907.45,163.13 914.84,158 922.23,149.03 929.61,136.22 937,120.84" stroke="#4de0c0" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+<circle cx="641.5" cy="256.65625" r="5.8" fill="#4de0c0" stroke="#101327" stroke-width="2.5"/>
+<text x="642" y="380" font-size="17" font-weight="500" text-anchor="middle" letter-spacing="0" fill="#bcc4df">Cutoff for predicting normal traffic</text>
+</g>
+</svg>
